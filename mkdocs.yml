@@ -1,0 +1,10 @@
+site_name: MkDocs Example
+site_description: A stock MkDocs scaffold used to see what the default theme and navigation look like out of the box.
+repo_url: https://github.com/zeanrovin/mkdocs-example
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - User Guide:
+      - Writing your docs: user-guide/writing-your-docs.md
+      - Styling your docs: user-guide/styling-your-docs.md
